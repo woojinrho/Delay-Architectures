@@ -1,3 +1,6 @@
+## Read the blog post on this project!
+https://lifeofrho.tistory.com/12
+
 ## Reproduce it
 
 ```
